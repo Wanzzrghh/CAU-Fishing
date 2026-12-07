@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useCart } from '../context/CartContext'
 
 function formatRupiah(price) {
   return `Rp${price.toLocaleString('id-ID')}`
@@ -6,6 +7,7 @@ function formatRupiah(price) {
 
 function ProductCard({ product }) {
   const isContainer = product.unit === 'Wadah'
+  const { addItem } = useCart()
   const [imageUnavailable, setImageUnavailable] = useState(false)
   const [quantity, setQuantity] = useState(isContainer ? 1 : 0.5)
 
@@ -35,7 +37,9 @@ function ProductCard({ product }) {
             onChange={(event) => setQuantity(event.target.value)}
           />
         </label>
-        <button className="button button--accent" type="button">Tambah</button>
+        <button className="button button--accent" type="button" onClick={() => addItem(product, quantity)}>
+          Tambah
+        </button>
       </div>
     </article>
   )
