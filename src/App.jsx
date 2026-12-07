@@ -3,6 +3,7 @@ import Footer from './components/Footer'
 import Navbar from './components/Navbar'
 import WhatsAppFloat from './components/WhatsAppFloat'
 import Home from './pages/Home'
+import Catalog from './pages/Catalog'
 
 function PlaceholderPage({ title }) {
   return (
@@ -18,7 +19,7 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/katalog" element={<PlaceholderPage title="Katalog" />} />
+        <Route path="/katalog" element={<Catalog />} />
         <Route path="/lokasi" element={<PlaceholderPage title="Lokasi & Jam Buka" />} />
         <Route path="/keranjang" element={<PlaceholderPage title="Keranjang" />} />
       </Routes>

@@ -226,6 +226,128 @@ body {
   outline-offset: 3px;
 }
 
+.catalog-page {
+  flex: 1;
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 2.5rem 1rem 3rem;
+  width: 100%;
+}
+
+.catalog-page__heading {
+  margin-bottom: 1.5rem;
+}
+
+.catalog-page__heading p {
+  color: var(--color-primary);
+  font-weight: 800;
+  margin: 0 0 0.35rem;
+}
+
+.catalog-page__heading h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  margin: 0 0 0.5rem;
+}
+
+.catalog-page__heading span {
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.product-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.product-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.product-card__image,
+.product-card__placeholder {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+}
+
+.product-card__placeholder {
+  align-items: center;
+  background: var(--color-primary);
+  color: var(--color-surface);
+  display: flex;
+  font-size: 1.1rem;
+  font-weight: 800;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.product-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0.9rem;
+}
+
+.product-card h2 {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.product-card__price {
+  color: var(--color-primary);
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.product-card__unit {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  margin: 0.2rem 0 1rem;
+}
+
+.product-card__quantity {
+  color: var(--color-muted);
+  display: grid;
+  font-size: 0.8rem;
+  font-weight: 700;
+  gap: 0.35rem;
+  margin-top: auto;
+}
+
+.product-card__quantity input {
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  min-width: 0;
+  padding: 0.55rem;
+  width: 100%;
+}
+
+.product-card .button {
+  border: 0;
+  cursor: pointer;
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 560px) {
   .navbar {
     align-items: flex-start;
