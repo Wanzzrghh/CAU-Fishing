@@ -5,6 +5,7 @@ import WhatsAppFloat from './components/WhatsAppFloat'
 import Home from './pages/Home'
 import Catalog from './pages/Catalog'
 import Cart from './pages/Cart'
+import Location from './pages/Location'
 
 function PlaceholderPage({ title }) {
   return (
@@ -21,7 +22,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/katalog" element={<Catalog />} />
-        <Route path="/lokasi" element={<PlaceholderPage title="Lokasi & Jam Buka" />} />
+        <Route path="/lokasi" element={<Location />} />
         <Route path="/keranjang" element={<Cart />} />
       </Routes>
       <Footer />
