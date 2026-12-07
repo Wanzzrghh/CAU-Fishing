@@ -1,0 +1,26 @@
+:root {
+  --color-primary: #0B3C6F;
+  --color-accent: #FFC929;
+  --color-background: #F5F9FC;
+  --color-surface: #FFFFFF;
+  --color-text: #17212B;
+  --color-muted: #5F6B76;
+  --color-border: #D9E2EA;
+  font-family: Inter, Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+}
+
+button,
+input {
+  font: inherit;
+}
