@@ -25,8 +25,8 @@ function Cart() {
 
   if (items.length === 0) {
     return (
-      <main className="cart-page">
-        <section className="cart-empty">
+      <main className="page cart-page">
+        <section className="cart-empty glass">
           <h1>Keranjang kamu masih kosong</h1>
           <p>Pilih umpan yang dibutuhkan dari katalog kami.</p>
           <Link className="button button--accent" to="/katalog">Lihat Katalog</Link>
@@ -36,7 +36,7 @@ function Cart() {
   }
 
   return (
-    <main className="cart-page">
+    <main className="page cart-page">
       <div className="cart-page__heading">
         <p>Keranjang Belanja</p>
         <h1>Pesanan kamu</h1>
@@ -47,7 +47,7 @@ function Cart() {
           const subtotal = Math.round(item.price * item.quantity)
 
           return (
-            <article className="cart-item" key={item.id}>
+            <article className="cart-item glass" key={item.id}>
               <div>
                 <h2>{item.name}</h2>
                 <p>{formatRupiah(item.price)} per {item.unit}</p>
@@ -74,7 +74,7 @@ function Cart() {
           )
         })}
       </section>
-      <section className="cart-summary" aria-label="Ringkasan pesanan">
+      <section className="cart-summary glass" aria-label="Ringkasan pesanan">
         <p><span>Total Item</span><strong>{formatQuantity(totalItems)}</strong></p>
         <p><span>Total Harga</span><strong>{formatRupiah(totalPrice)}</strong></p>
         <button className="cart-clear" type="button" onClick={handleClearCart}>Kosongkan Keranjang</button>
