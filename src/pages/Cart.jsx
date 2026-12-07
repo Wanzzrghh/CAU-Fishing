@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
+import { createWhatsAppLink } from '../utils/whatsapp'
 
 function formatRupiah(price) {
   return `Rp${price.toLocaleString('id-ID')}`
@@ -77,7 +78,14 @@ function Cart() {
         <p><span>Total Item</span><strong>{formatQuantity(totalItems)}</strong></p>
         <p><span>Total Harga</span><strong>{formatRupiah(totalPrice)}</strong></p>
         <button className="cart-clear" type="button" onClick={handleClearCart}>Kosongkan Keranjang</button>
-        <button className="button button--disabled" disabled type="button">Pesan via WhatsApp</button>
+        <a
+          className="button button--accent"
+          href={createWhatsAppLink(items)}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Pesan via WhatsApp
+        </a>
       </section>
     </main>
   )
