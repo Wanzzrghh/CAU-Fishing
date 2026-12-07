@@ -24,3 +24,128 @@ button,
 input {
   font: inherit;
 }
+
+body {
+  min-height: 100vh;
+}
+
+#root,
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.navbar {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 1rem;
+}
+
+.navbar__brand {
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.navbar__links {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.navbar__links a {
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.5rem;
+  text-decoration: none;
+}
+
+.navbar__links a.active {
+  color: var(--color-primary);
+}
+
+.navbar__cart {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.35rem;
+}
+
+.navbar__badge {
+  background: var(--color-accent);
+  border-radius: 999px;
+  color: var(--color-text);
+  min-width: 1.4rem;
+  padding: 0.05rem 0.35rem;
+  text-align: center;
+}
+
+.page-placeholder {
+  flex: 1;
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 3rem 1rem;
+  width: 100%;
+}
+
+.site-footer {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  margin-top: auto;
+  padding: 1.5rem 1rem;
+}
+
+.site-footer__content {
+  margin: 0 auto;
+  max-width: 1120px;
+}
+
+.site-footer p {
+  margin: 0.35rem 0 0;
+}
+
+.whatsapp-float {
+  background: var(--color-accent);
+  border-radius: 999px;
+  bottom: 1rem;
+  color: var(--color-text);
+  font-weight: 800;
+  padding: 0.8rem 1rem;
+  position: fixed;
+  right: 1rem;
+  text-decoration: none;
+}
+
+.whatsapp-float:focus-visible,
+.navbar a:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .navbar__links {
+    justify-content: flex-start;
+    width: 100%;
+  }
+}

@@ -1,5 +1,30 @@
+import { Route, Routes } from 'react-router-dom'
+import Footer from './components/Footer'
+import Navbar from './components/Navbar'
+import WhatsAppFloat from './components/WhatsAppFloat'
+
+function PlaceholderPage({ title }) {
+  return (
+    <main className="page-placeholder">
+      <h1>{title}</h1>
+    </main>
+  )
+}
+
 function App() {
-  return <main>CAU Fishing</main>
+  return (
+    <div className="app-shell">
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<PlaceholderPage title="CAU Fishing" />} />
+        <Route path="/katalog" element={<PlaceholderPage title="Katalog" />} />
+        <Route path="/lokasi" element={<PlaceholderPage title="Lokasi & Jam Buka" />} />
+        <Route path="/keranjang" element={<PlaceholderPage title="Keranjang" />} />
+      </Routes>
+      <Footer />
+      <WhatsAppFloat />
+    </div>
+  )
 }
 
 export default App
